@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+body {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(9, 65, 65);
+  padding: 4rem;
+  font-size: clamp(1rem, 2vw, 1.75rem);
+  font-family: "Be Vietnam Pro", "Times New Roman", Arial, sans-serif;
+  color: white;
+  width: 90%;
+  max-width: 800px;
+  min-height: 300px;
+  border-radius: 16px;
+  box-sizing: border-box;
+  min-height: auto;
+}
+
+.clock p {
+  margin: 0;
+  padding: 0;
+}
+
+.clock h1 {
+  margin: 0;
+}
+
+.dates {
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+}
+
+#clockText {
+  font-size: clamp(2rem, 6vw, 4rem);
+}
+
+.themes button {
+  background-color: rgb(9, 65, 65);
+  border: 0;
+  color: white;
+}
+
+#lightTheme {
+  display: none;
+}
+
+.quotes {
+  text-align: center;
+  font-style: italic;
+  font-size: 20px;
+  font-weight: 300;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 2rem;
+    text-align: center;
+  }
+
+  .dates {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .social i {
+    font-size: 28px;
+  }
+
+  .quotes {
+    font-size: 16px;
+  }
+}
